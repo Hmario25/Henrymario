@@ -10,7 +10,7 @@ I turn raw, multi-source datasets into clean relational models and executive Pow
 ### 🛠️ Tech Stack & Core Skills
 
 **Data Analytics & Business Intelligence**  
-![Power BI](excel13316.png)
+![Power BI]([excel13316.png](https://www.linkedin.com/in/henry-agabi-663b0036b/))
 ![Microsoft Excel](https://shields.io)
 ![Data Modeling](https://shields.io)
 ![Data Cleaning](https://shields.io)
